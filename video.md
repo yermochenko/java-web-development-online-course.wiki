@@ -7,3 +7,5 @@
 1. [Введение. Работа с Git](https://youtu.be/euL4g2-lucE)
 
 2. [Версии Java. Компиляция и запуск в консоли](https://youtu.be/86Z_G50mQos)
+
+3. [Модель памяти JVM. Garbage Collector](https://youtu.be/bZ91o3mflq4)
