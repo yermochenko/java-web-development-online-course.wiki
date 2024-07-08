@@ -11,3 +11,5 @@
 3. [Модель памяти JVM. Garbage Collector](https://youtu.be/bZ91o3mflq4)
 
 4. [Объекты. Классы. Инкапсуляция](https://youtu.be/9b1xHsyhUsY)
+
+5. [Инкапсуляция. Пакеты. Области видимости](https://youtu.be/QK9nV7iyhSA)
