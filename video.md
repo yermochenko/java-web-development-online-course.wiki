@@ -17,3 +17,5 @@
 6. [Mutable классы, get-теры и set-теры](https://youtu.be/7QhrNXBYDQ0)
 
 7. [Immutable классы](https://youtu.be/j3qkkPfqIBs)
+
+8. [Вычисляемые свойства](https://youtu.be/mXA9nzsrt1s)
