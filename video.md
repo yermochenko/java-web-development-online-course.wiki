@@ -13,3 +13,5 @@
 4. [Объекты. Классы. Инкапсуляция](https://youtu.be/9b1xHsyhUsY)
 
 5. [Инкапсуляция. Пакеты. Области видимости](https://youtu.be/QK9nV7iyhSA)
+
+6. [Mutable классы, get-теры и set-теры](https://youtu.be/7QhrNXBYDQ0)
