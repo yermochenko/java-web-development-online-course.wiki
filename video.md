@@ -19,3 +19,5 @@
 7. [Immutable классы](https://youtu.be/j3qkkPfqIBs)
 
 8. [Вычисляемые свойства](https://youtu.be/mXA9nzsrt1s)
+
+9. [Наследование](https://youtu.be/DmpMetrmD-4)
