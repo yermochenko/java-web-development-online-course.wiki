@@ -21,3 +21,5 @@
 8. [Вычисляемые свойства](https://youtu.be/mXA9nzsrt1s)
 
 9. [Наследование](https://youtu.be/DmpMetrmD-4)
+
+10. [Полиморфизм](https://youtu.be/cF4Ibrc1bPM)
